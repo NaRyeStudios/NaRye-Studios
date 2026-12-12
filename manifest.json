@@ -1,0 +1,9 @@
+{
+  "name": "NaRye Studios",
+  "short_name": "NaRye Studios",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "description": "NaRye Studios creative software suite."
+}
