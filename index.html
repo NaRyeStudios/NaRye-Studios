@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="NaRye Studios">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <title>NaRye Studios</title>
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-mark"><span>NR</span></div>
+        <div>
+          <p class="eyebrow">CREATIVE SUITE</p>
+          <h1>NaRye Studios</h1>
+        </div>
+      </div>
+      <button class="menu-button" id="menuButton" type="button" aria-label="Open studio menu">•••</button>
+    </header>
+
+    <section class="welcome" aria-labelledby="welcomeTitle">
+      <p class="eyebrow">YOUR STUDIO</p>
+      <h2 id="welcomeTitle">Create. Build. Tell your story.</h2>
+      <p class="subtle">One home for the NaRye creative software ecosystem.</p>
+    </section>
+
+    <section class="apps" aria-label="NaRye applications">
+      <button class="app-card featured" type="button" data-app="NaRye Score">
+        <span class="app-icon score">S</span>
+        <span class="app-name">NaRye Score</span>
+        <span class="app-state">Coming soon</span>
+      </button>
+      <button class="app-card" type="button" data-app="NaRye Form">
+        <span class="app-icon form">F</span>
+        <span class="app-name">NaRye Form</span>
+        <span class="app-state">Coming soon</span>
+      </button>
+      <button class="app-card" type="button" data-app="NaRye DAW">
+        <span class="app-icon daw">D</span>
+        <span class="app-name">NaRye DAW</span>
+        <span class="app-state">Coming soon</span>
+      </button>
+      <button class="app-card" type="button" data-app="Song Generator">
+        <span class="app-icon song">♪</span>
+        <span class="app-name">Song Generator</span>
+        <span class="app-state">Coming soon</span>
+      </button>
+      <button class="app-card" type="button" data-app="Astro Praxis">
+        <span class="app-icon astro">A</span>
+        <span class="app-name">Astro Praxis</span>
+        <span class="app-state">Coming soon</span>
+      </button>
+      <button class="app-card" type="button" data-app="Storyhouse">
+        <span class="app-icon story">T</span>
+        <span class="app-name">Storyhouse</span>
+        <span class="app-state">Coming soon</span>
+      </button>
+    </section>
+
+    <section class="workspace" aria-label="Studio workspace">
+      <div>
+        <p class="eyebrow">WORKSPACE</p>
+        <h3>Projects</h3>
+        <p class="subtle">Your project area will live here as the studio grows.</p>
+      </div>
+      <button class="outline-button" id="projectsButton" type="button">Projects</button>
+    </section>
+
+    <footer>
+      <span>NaRye Studios</span>
+      <span>v0.1 shell</span>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
